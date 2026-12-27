@@ -1,0 +1,5 @@
+Task ID,Task,Category,Priority,Owner,Start Date,Due Date,Status,Progress,Next Action,Notes
+T-001,Collect source documents,Administration,High,Alex Morgan,2027-01-11,2027-01-13,Completed,100%,Verify document list,Fictional demonstration data
+T-002,Prepare first draft,Documentation,High,Samira Hassan,2027-01-14,2027-01-18,In Progress,60%,Complete remaining sections,Fictional demonstration data
+T-003,Review draft,Quality Check,Medium,Daniel Reed,2027-01-19,2027-01-20,Not Started,0%,Review after draft,Fictional demonstration data
+T-004,Finalize and hand over,Delivery,Medium,Alex Morgan,2027-01-21,2027-01-22,Not Started,0%,Confirm final format,Fictional demonstration data
